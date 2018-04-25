@@ -117,6 +117,7 @@ The contents of the client directory should appear as follows:
 ```
 opendxl-geolocation\
     client\
+        clean.py
         dist.py
         doc\
         geolocationclient\
