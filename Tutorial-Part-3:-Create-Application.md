@@ -117,6 +117,7 @@ Open the `requesthandler.py` file within the `geolocationservice` directory for 
 Add an import of the `requests` library to the top of the request handlers file as shown below:
 
 ```python
+from __future__ import absolute_import
 import logging
 # Requests library
 import requests
