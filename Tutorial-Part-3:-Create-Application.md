@@ -89,6 +89,7 @@ The contents of the application directory should appear as follows:
 opendxl-geolocation\
     app\
         config\
+        clean.py
         dist.py
         doc\
         Dockerfile
