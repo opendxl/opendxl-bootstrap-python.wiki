@@ -61,7 +61,7 @@ At this point the OpenDXL Bootstrap application will be executed resulting in th
 
 To generate the application, execute the following command from the `opendxl-geolocation` directory.
 
-`python -m dxlbootstrap application-template application-template.config app`
+`dxlbootstrap application-template application-template.config app`
 
 The command above creates a project using the ``application-template`` with the properties in the configuration file created previously (``application-template.config``). The output of the generation is placed in the ``app`` output directory. For complete details about the Bootstrap application command line and its related arguments refer to [this page](Running-OpenDXL-Bootstrap).
 
